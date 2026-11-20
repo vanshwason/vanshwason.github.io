@@ -3,54 +3,52 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pixel GPS Radar Privacy Policy</title>
-<style>
-  :root { --bg:#000; --fg:#d8d8d8; --accent:#00ff6e; --muted:#8a8a8a; --line:#1f3a2a; }
-  body { background:var(--bg); color:var(--fg); font:16px/1.6 ui-monospace, Menlo, Consolas, monospace; margin:0; }
-  main { max-width:720px; margin:0 auto; padding:40px 16px 64px; }
-  h1 { color:var(--accent); font-size:26px; margin:0 0 4px; letter-spacing:1px; }
-  h2 { color:var(--accent); font-size:18px; margin:36px 0 8px; }
-  .date { color:var(--muted); margin-bottom:24px; }
-  .lead { font-size:17px; color:#fff; }
-  table { width:100%; border-collapse:collapse; font-size:14px; }
-  th, td { text-align:left; vertical-align:top; padding:8px; border-bottom:1px solid var(--line); }
-  th { color:var(--accent); }
-  a { color:var(--accent); }
-  .wrap { overflow-x:auto; }
-</style>
+<title>Pixel GPS Radar Privacy</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main>
-<h1>Pixel GPS Radar Privacy Policy</h1>
-<div class="date">Effective 24 October 2026</div>
+<p class="mono"><a href="index.html">&larr; Pixel GPS Radar</a></p>
+<h1>Privacy policy</h1>
+<p class="muted">Effective 20 November 2026 (version 3.2)</p>
 
-<p class="lead">Pixel GPS Radar does not collect, store or share any personal data. Everything it shows is worked out on your watch and stays there.</p>
+<p class="tag">Pixel GPS Radar keeps your data on your watch. Your location, health data and settings are never sent to the developer or anyone else.</p>
+<p>The only thing that ever leaves the watch is a small premium-unlock check, and only after you pick a premium option. Details below.</p>
 
-<h2>What the watch face uses</h2>
-<p>The face reads a few values from your watch to draw the screen. None of them leave the watch.</p>
+<h2>What the face reads on your watch</h2>
 <div class="wrap"><table>
-<tr><th>Data</th><th>Why it is used</th><th>Where it goes</th></tr>
-<tr><td>Location (your watch's last GPS fix, or your phone's location)</td><td>To centre the map on where you are</td><td>Stays on the watch. Never sent anywhere.</td></tr>
-<tr><td>Heart rate (Instinct models, if switched on)</td><td>To show your current heart rate</td><td>Stays on the watch</td></tr>
+<tr><th>Data</th><th>Why</th><th>Where it goes</th></tr>
+<tr><td>Location: the last position your watch already knows (from an activity, or your phone)</td><td>To centre the map on where you are. The face never switches the GPS on.</td><td>Stays on the watch</td></tr>
+<tr><td>Sunrise and sunset times (newer watches)</td><td>To guess your area until the first position arrives</td><td>Stays on the watch</td></tr>
+<tr><td>Heart rate, steps, Body Battery, battery, notification count</td><td>To show the data field you picked</td><td>Stays on the watch</td></tr>
 <tr><td>Time and date</td><td>To show the time and date</td><td>Stays on the watch</td></tr>
-<tr><td>Your settings (colour theme, heart rate on or off)</td><td>To remember your choices</td><td>Saved on the watch and in your Garmin Connect app by Garmin's settings system</td></tr>
+<tr><td>Your settings (colour, data field, zoom)</td><td>To remember your choices</td><td>On the watch, and synced by Garmin's settings system to your Garmin Connect app</td></tr>
 </table></div>
+
+<h2>Premium unlock (KiezelPay)</h2>
+<p>Premium colours and data fields are unlocked through <a href="https://kiezelpay.com">KiezelPay</a>. Only after you pick a premium option, the watch checks your unlock status in the background about every 5 minutes until it is unlocked. Each check sends:</p>
+<ul>
+  <li>the app's KiezelPay product number,</li>
+  <li>an anonymous ID that Garmin gives this app on this watch (it is not your name, email or Garmin account),</li>
+  <li>your watch model.</li>
+</ul>
+<p>No location, health data or settings are sent. If you pay, you do it on KiezelPay's website, and KiezelPay handles your payment under its own privacy policy. The developer never sees your card details.</p>
+<p>If you only use the free options (green, white, heart rate, zoom), the face makes no connection at all.</p>
 
 <h2>What it never does</h2>
 <ul>
-<li>It has no internet access. The app requests no network, background or sensor permissions.</li>
-<li>It shows no ads and contains no analytics or tracking.</li>
-<li>It has no accounts and asks for no name, email or other personal details.</li>
-<li>It does not sell, rent or share data with anyone, because it holds none to share.</li>
+  <li>No ads, analytics or tracking.</li>
+  <li>No accounts. It never asks for your name, email or other personal details.</li>
+  <li>No online lookups of your location.</li>
+  <li>Never sells, rents or shares data.</li>
 </ul>
 
 <h2>Garmin's role</h2>
-<p>You install the face through Garmin's Connect IQ Store and the Garmin Connect app. Garmin handles the download, settings sync and your Garmin account under its own <a href="https://www.garmin.com/privacy">privacy policy</a>.</p>
-<p>If the face crashes, Garmin may give the developer an error report. It shows the watch model, firmware version and where in the code the error happened, not who you are or where you are.</p>
+<p>You install the face through Garmin's Connect IQ Store and the Garmin Connect app. Garmin handles the download, settings sync and your Garmin account under its own <a href="https://www.garmin.com/privacy">privacy policy</a>. If the face crashes, Garmin may send the developer an error report with the watch model, firmware version and the place in the code, not who or where you are.</p>
 
 <h2>Changes and contact</h2>
-<p>If a future version adds a feature that needs data, such as unlocking premium features, this policy will be updated before that version is released, and the effective date above will change.</p>
-<p>Questions or feedback: email <a href="mailto:pixelgpsradar.alto546@passfwd.com">pixelgpsradar.alto546@passfwd.com</a>.</p>
+<p>If a future version changes what data is used, this page will be updated before that version is released, and the date above will change.</p>
+<footer>Questions: <a href="mailto:pixelgpsradar.alto546@passfwd.com">pixelgpsradar.alto546@passfwd.com</a></footer>
 </main>
 </body>
 </html>

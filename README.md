@@ -55,4 +55,4 @@ You never need to pay to use the face.
 2. Tap Install and pick it as your watch face.
 3. Customise colours and data fields in the Connect IQ app, or on the watch: hold UP → Watch Face → Customize.
 
-<sub>Pixel GPS Radar is an independent watch face, not made by Garmin. This repository holds the website and privacy policy. Questions: pixelgpsradar.alto546@passfwd.com</sub>
+<sub>Pixel GPS Radar is an independent watch face, not made by Garmin. Designed by me and built with the help of AI coding tools. This repository holds the website and privacy policy. Questions: pixelgpsradar.alto546@passfwd.com</sub>

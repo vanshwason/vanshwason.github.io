@@ -23,3 +23,8 @@ th,td{text-align:left;vertical-align:top;padding:9px 8px;border-bottom:1px solid
 th{color:var(--accent)}
 .wrap{overflow-x:auto}
 footer{margin-top:48px;color:var(--muted);font-size:13px;border-top:1px solid var(--line);padding-top:16px}
+main>h3{color:#fff;font-size:16px;margin:22px 0 4px}
+main>h3+p{margin-top:0}
+th{white-space:nowrap}
+.shots img{height:auto}
+.shots img.sq{border-radius:16%}

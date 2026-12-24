@@ -3,7 +3,7 @@
 <h1 align="center">Pixel GPS Radar: pixel world map watch face for Garmin</h1>
 
 <p align="center"><b>A free Garmin Connect IQ watch face that turns your wrist into a radar station.</b><br>
-Retro pixel world map · Live radar ping · Always-on display · Instinct sonar · 150+ watches</p>
+Retro digital pixel world map · Animated radar ping · AMOLED always-on display · Instinct sonar · 150+ watches</p>
 
 <p align="center"><a href="https://apps.garmin.com/apps/35ad936f-7393-4dc4-8d87-832dc031ea2c"><b>⌚ Get it on the Connect IQ Store (free)</b></a><br>
 <a href="https://vanshwason.github.io/pixel-gps-radar/">Website</a> · <a href="https://vanshwason.github.io/pixel-gps-radar/privacy.html">Privacy policy</a></p>
